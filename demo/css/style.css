@@ -69,7 +69,7 @@ form {
 }
 
 form.is-disabled {
-	opacity: 0.2;
+	opacity: 0;
 	pointer-events: none;
 }
 
@@ -135,4 +135,8 @@ input {
 
 .cb--toggle:checked + label::after {
 	transform: translate(calc( var(--w) - 2 * var(--pd) - 100%), -50%);
+}
+
+.fancy-modes {
+	display: none;
 }
