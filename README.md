@@ -4,19 +4,19 @@ Control a Magic Blue lightbulb with Javascript using the Web Bluetooth API
 
 ## How to use
 
-Include magicblue.js as a module in your page
+Include webbluetooth.js and magicblue.js as regular scripts in your page (not as modules). webbluetooth.js must be loaded before magicblue.js, and your own script after both:
 ```html
-<script src="js/magicblue.js" type="module"></script>
+<script src="js/webbluetooth.js"></script>
+<script src="js/magicblue.js"></script>
+<script src="js/my-script.js"></script>
 ```
 
-in your javascript file (make sure it's specified as type `module`):
-* import the MagicBlue class:
-* instantiate it
+in your javascript file:
+* instantiate the MagicBlue class
 * **In response to a user action** connect with it
 * call one of its methods
 
 ```javascript
-import {MagicBlue} from './magicblue.js';
 const bulb = new MagicBlue();
 document.getElementById('my-connect-button').addEventListener('click', (e) => {
 	e.preventDefault();
